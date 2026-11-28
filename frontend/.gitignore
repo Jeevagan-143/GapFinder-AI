@@ -1,0 +1,12 @@
+@'
+.env
+.env.*
+!.env.example
+backend/.env
+venv/
+.venv/
+__pycache__/
+node_modules/
+dist/
+storage/
+'@ | Set-Content .gitignore

@@ -1,0 +1,21 @@
+﻿Chapter 1: Introduction to Physics
+
+Physics is the study of matter, energy, motion and forces.
+
+Newton's First Law:
+An object remains at rest or in uniform motion unless acted upon by an external force.
+
+Newton's Second Law:
+Force equals mass multiplied by acceleration. Formula: F = ma.
+
+Newton's Third Law:
+For every action, there is an equal and opposite reaction.
+
+Gravity:
+Gravity is the force that attracts objects towards the Earth.
+
+Energy:
+Energy is the ability to do work. The SI unit of energy is Joule.
+
+Work:
+Work is done when a force moves an object through a distance.
