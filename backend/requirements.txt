@@ -14,3 +14,5 @@ langchain-google-genai
 langchain-chroma
 chromadb
 sentence-transformers
+
+PyMuPDF
